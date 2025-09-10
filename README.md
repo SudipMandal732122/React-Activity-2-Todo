@@ -13,7 +13,6 @@ This is a **React-based Todo List Application** built with **Vite**. It helps us
 - **React**: For building the component-based user interface and managing state with hooks.
 - **Vite**: A fast development server and build tool for modern web applications.
 - **UUID**: For generating unique IDs for each task.
-- **CSS**: For styling the application.
 
 ## How It Works:
 The application maintains a list of tasks in its state using the `useState` hook. Users can interact with the app to add, delete, and update tasks dynamically. The `TodoList` component handles all task-related logic, including rendering the task list and managing user interactions.
