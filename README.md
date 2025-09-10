@@ -1,12 +1,18 @@
-# React + Vite
+Todo List Application
+This project is a React-based Todo List Application that helps users manage their daily tasks efficiently. It demonstrates the use of modern React features and tools to create an interactive and dynamic user experience.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features:
+Add Tasks: Users can add new tasks to the list.
+Delete Tasks: Tasks can be removed individually.
+Mark as Done: Tasks can be marked as completed, with an option to mark all tasks as done at once.
+Dynamic Styling: Completed tasks are visually distinguished with a strikethrough effect.
+Unique Identifiers: Each task is assigned a unique ID using the uuid library.
+Technologies Used:
+React: For building the component-based user interface and managing state with hooks.
+Vite: A fast development server and build tool for modern web applications.
+UUID: For generating unique IDs for each task.
+CSS: For styling the application.
+How It Works:
+The application maintains a list of tasks in its state using the useState hook. Users can interact with the app to add, delete, and update tasks dynamically. The TodoList component handles all task-related logic, including rendering the task list and managing user interactions.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is a great example of building a simple yet functional React application. It is ideal for beginners learning React or developers looking to create a basic task management tool.
